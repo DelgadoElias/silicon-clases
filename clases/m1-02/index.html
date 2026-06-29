@@ -1,0 +1,68 @@
+<html lang="es">
+    <head>
+        <title>My Page</title>
+        <link rel="stylesheet" href="styles.css">
+    </head>
+    <body>
+
+        <section class="container">
+        <p class="hola-mundo">
+            HOLA MUNDO DESDE CSS
+        </p>
+        </section>
+
+        <button class="btn">MI BOTON</button>
+
+        <h1
+            aria-label="Titulo principal"
+            class="mititulo" 
+            id="tituloprincipal">Clase nro 2 css</h1>
+        <nav>
+            <a href="index.html">Inicio</a>
+            <p>Contenido de la página</p>
+        </nav>
+        <p class="parrafos"> Otro contenido de la pagina</p>
+        <a href="index.html">Final</a>
+
+        <ul class="listado">
+            <li class="item listado">1</li>
+            <li class="item listado">2</li>
+            <li class="item listado">3</li>
+            <li class="item listado">4</li>
+            <li class="item listado">5</li>
+        </ul>
+
+        <p class="titulo parrafos" id="extension">Esto no necesita extensiones</p>
+
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Sint, neque eos beatae mollitia a quas dolorum architecto cum qui quaerat officiis libero iure vel voluptates distinctio deserunt nisi facilis ipsam.</p>
+
+        <form method="post" action="otroarchivo.html">
+            <label id="etiqueta-nombre" 
+            aria-label="Ingresa tu nombre, podes tener entre 8 y 15 caracteres"
+            >Inserte su nombre</label>
+
+            <input 
+            aria-describedby="etiqueta-nombre" 
+            type="text" 
+            inputmode="email"
+            name="titulo" placeholder="Ingrese su nombre"
+            required
+            minlength="8"
+            maxlength="15"
+            role=""
+            >
+            
+            <label for="correo-texto" class="correo">
+                Ingresa tu correo
+            </label>
+
+            <input id="correo-texto" name="correo" type="email" class="correo-texto">
+
+            <input type="month">
+
+            <input type="color">
+
+            <button>Enviar informacion</button>
+        </form>
+    </body>
+</html>

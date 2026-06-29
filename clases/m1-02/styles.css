@@ -1,0 +1,93 @@
+
+
+h1 {
+
+}
+
+a {
+    color: navy;
+    font-size: 32px;
+}
+
+nav a {
+    color: pink;
+}
+
+nav a:visited {
+    color: green;
+}
+
+.parrafo {
+    color: green;
+}
+
+p {
+    color: brown;
+}
+
+section.parrafo#titulo p {
+    color: lightblue;
+}
+
+#titulo, .listado {
+    color: navy;
+}
+
+button {
+    background-color: lightblue;
+    border-radius: 10px;
+}
+
+button.formulario {
+    background-color: lightgreen;
+}
+
+
+
+
+
+.hola-mundo {
+    color: blue;
+    font-weight: bolder;
+    font-size: 32px;
+    background-color: magenta;
+    border-color: brown;
+    border-width: 5px;
+    border-style: solid;
+
+    padding: 40px;
+}
+
+button.btn {
+    padding: 0px;
+    border: none;
+    padding: 20px;
+}
+
+button.btn:hover {
+    background-color: rgb(255, 0, 0);
+    color: white;
+}
+
+button.btn:focus {
+    background-color: rgb(102, 32, 194);
+    color: white;
+}
+
+
+.container {
+    padding: 40px;
+}
+
+ul li.item {
+    color: red;
+    font-size: 32px;
+}
+
+ul li.item:first-child {
+    color: blue;
+}
+
+ul li.item:nth-child(3) {
+    color: rgb(255, 0, 212);
+}
